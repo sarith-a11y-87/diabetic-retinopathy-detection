@@ -1,0 +1,39 @@
+# ---------------------------------------------------------------
+# Line endings
+# ---------------------------------------------------------------
+* text=auto eol=lf
+*.py    text eol=lf
+*.md    text eol=lf
+*.txt   text eol=lf
+*.csv   text eol=lf
+*.ipynb text eol=lf
+
+# Binaries — never convert line endings
+*.pth   binary
+*.pt    binary
+*.png   binary
+*.jpg   binary
+
+# Collapse notebook diffs in pull requests (they are mostly JSON noise)
+*.ipynb linguist-generated=true
+results/figures/* linguist-documentation=true
+
+# ---------------------------------------------------------------
+# OPTIONAL — Git LFS
+# ---------------------------------------------------------------
+# This repository has two files near GitHub's 50 MB warning threshold:
+#   models/best_dr_model.pth                        ~44 MB
+#   notebooks/executed/01_..._EXECUTED.ipynb        ~55 MB
+# Both are under the 100 MB hard limit, so a normal push works and LFS
+# is NOT required.
+#
+# To use LFS anyway, install it first (https://git-lfs.com), then:
+#     git lfs install
+#     # uncomment the two lines below
+#     git add --renormalize -A
+#
+# Leaving these commented is deliberate: an active LFS filter on a
+# machine without git-lfs installed makes `git add` fail outright.
+#
+# *.pth            filter=lfs diff=lfs merge=lfs -text
+# *_EXECUTED.ipynb filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,54 @@
+# ---------------------------------------------------------------
+# SECRETS — never commit these
+# ---------------------------------------------------------------
+_local/
+kaggle.json
+**/kaggle.json
+.kaggle/
+*.key
+*.pem
+.env
+.env.*
+secrets.*
+
+# ---------------------------------------------------------------
+# Data — the APTOS dataset is downloaded, never committed (~9 GB)
+# ---------------------------------------------------------------
+data/
+aptos2019-blindness-detection/
+preprocessed_images/
+preprocessed_step7/
+*.zip
+train_images/
+test_images/
+train_split.csv
+val_split.csv
+test_split.csv
+
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ---------------------------------------------------------------
+# OS / editor
+# ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ---------------------------------------------------------------
+# Scratch
+# ---------------------------------------------------------------
+*.log
+tmp/
+scratch/
